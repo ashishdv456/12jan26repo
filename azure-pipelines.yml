@@ -11,6 +11,7 @@ stages:
           inputs:
             terraformVersion: 'latest'
         - task: TerraformTask@5
+          displayName: init
           inputs:
             provider: 'azurerm'
             command: 'init'
@@ -20,10 +21,12 @@ stages:
             backendAzureRmContainerName: 'newcontainer26jan'
             backendAzureRmKey: 'newkey'
         - task: TerraformTask@5
+          displayName: plan
           inputs:
             provider: 'azurerm'
             command: 'plan'
         - task: TerraformTask@5
+          displayName: apply
           inputs:
             provider: 'azurerm'
             command: 'apply'
