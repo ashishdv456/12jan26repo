@@ -1,5 +1,6 @@
 trigger : none
-pool    : 10jan26_agent
+pool    : 
+  name    : 10jan26_agent
 stages:
   - stage: 
     displayName: terraform-tool
