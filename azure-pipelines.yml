@@ -13,12 +13,11 @@ stages:
           inputs:
             provider: 'azurerm'
             command: 'init'
-            backendServiceArm: 'Jan26_sev_con'
             backendAzureRmOverrideSubscriptionID: 'b3922ee1-b132-4af3-a9e7-52bfedb4da65'
             backendAzureRmResourceGroupName: 'airtelribbon'
             backendAzureRmStorageAccountName: 'ashish1a29'
             backendAzureRmContainerName: 'newcontainer26jan'
-            backendAzureRmKey: 'yamlkey'
+            backendAzureRmKey: 'newkey'
         - task: TerraformTask@5
           inputs:
             provider: 'azurerm'
